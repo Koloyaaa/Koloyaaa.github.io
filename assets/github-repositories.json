@@ -1,34 +1,92 @@
 {
   "EverMind-AI/Raven": {
     "stars": 6478,
-    "forks": 311
+    "forks": 311,
+    "pullRequests": {
+      "1109": {
+        "additions": 278,
+        "deletions": 15
+      },
+      "1163": {
+        "additions": 160,
+        "deletions": 3
+      },
+      "1412": {
+        "additions": 522,
+        "deletions": 46
+      },
+      "1485": {
+        "additions": 197,
+        "deletions": 19
+      }
+    }
   },
   "Cygnux-Labs/Tracekit": {
     "stars": 1010,
-    "forks": 181
+    "forks": 181,
+    "pullRequests": {
+      "805": {
+        "additions": 731,
+        "deletions": 38
+      },
+      "889": {
+        "additions": 2759,
+        "deletions": 26
+      }
+    }
   },
   "Koloyaaa/academic-translation-toolkit": {
     "stars": 177,
-    "forks": 10
+    "forks": 10,
+    "pullRequests": {}
   },
   "iammrduncan/thermite": {
     "stars": 121,
-    "forks": 15
+    "forks": 15,
+    "pullRequests": {
+      "67": {
+        "additions": 535,
+        "deletions": 85
+      }
+    }
   },
   "cognicore-dev/cognicore-env": {
     "stars": 101,
-    "forks": 16
+    "forks": 16,
+    "pullRequests": {
+      "168": {
+        "additions": 54,
+        "deletions": 33
+      },
+      "187": {
+        "additions": 87,
+        "deletions": 3
+      }
+    }
   },
   "Feeesack/codex-maid-widget": {
     "stars": 75,
-    "forks": 8
+    "forks": 8,
+    "pullRequests": {
+      "4": {
+        "additions": 2,
+        "deletions": 1
+      }
+    }
   },
   "agentskillexchange/skills": {
     "stars": 72,
-    "forks": 167
+    "forks": 167,
+    "pullRequests": {
+      "135": {
+        "additions": 521,
+        "deletions": 27
+      }
+    }
   },
   "Koloyaaa/DaFeiYu": {
     "stars": 43,
-    "forks": 1
+    "forks": 1,
+    "pullRequests": {}
   }
 }
