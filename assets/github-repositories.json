@@ -51,7 +51,7 @@
     }
   },
   "cognicore-dev/cognicore-env": {
-    "stars": 104,
+    "stars": 107,
     "forks": 16,
     "pullRequests": {
       "168": {
@@ -76,7 +76,7 @@
   },
   "agentskillexchange/skills": {
     "stars": 72,
-    "forks": 169,
+    "forks": 170,
     "pullRequests": {
       "135": {
         "additions": 521,
