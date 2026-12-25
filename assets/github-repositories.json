@@ -1,7 +1,7 @@
 {
   "EverMind-AI/Raven": {
-    "stars": 6484,
-    "forks": 313,
+    "stars": 6486,
+    "forks": 314,
     "pullRequests": {
       "1109": {
         "additions": 278,
@@ -51,7 +51,7 @@
     }
   },
   "cognicore-dev/cognicore-env": {
-    "stars": 107,
+    "stars": 109,
     "forks": 16,
     "pullRequests": {
       "168": {
@@ -76,7 +76,7 @@
   },
   "agentskillexchange/skills": {
     "stars": 72,
-    "forks": 170,
+    "forks": 171,
     "pullRequests": {
       "135": {
         "additions": 521,
