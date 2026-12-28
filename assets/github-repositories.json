@@ -1,7 +1,7 @@
 {
   "EverMind-AI/Raven": {
-    "stars": 6494,
-    "forks": 317,
+    "stars": 6497,
+    "forks": 319,
     "pullRequests": {
       "1109": {
         "additions": 278,
@@ -22,7 +22,7 @@
     }
   },
   "Cygnux-Labs/Tracekit": {
-    "stars": 1007,
+    "stars": 1008,
     "forks": 180,
     "pullRequests": {
       "805": {
@@ -36,7 +36,7 @@
     }
   },
   "Koloyaaa/academic-translation-toolkit": {
-    "stars": 183,
+    "stars": 185,
     "forks": 10,
     "pullRequests": {}
   },
@@ -51,7 +51,7 @@
     }
   },
   "cognicore-dev/cognicore-env": {
-    "stars": 119,
+    "stars": 120,
     "forks": 16,
     "pullRequests": {
       "168": {
@@ -76,7 +76,7 @@
   },
   "agentskillexchange/skills": {
     "stars": 73,
-    "forks": 179,
+    "forks": 182,
     "pullRequests": {
       "135": {
         "additions": 521,
@@ -85,7 +85,7 @@
     }
   },
   "Koloyaaa/DaFeiYu": {
-    "stars": 43,
+    "stars": 44,
     "forks": 1,
     "pullRequests": {}
   }
